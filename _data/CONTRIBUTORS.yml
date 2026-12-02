@@ -10,33 +10,131 @@
 #          Contributors page and the colour of their badge (Lead = orange, Contributor = blue)
 #    affiliation: affiliation
 #    image_url: absolute path to image (default image from github)
-Mijke Jetten:
-    git: MijkeJetten
-    role: Lead
-    email: m.jetten@health-ri.nl
-    affiliation: Health-RI / ELIXIR-NL
-    orcid: 0000-0001-9114-2896
-Xenia Perez Sitja:
-    git: sitjart
-    orcid: 0000-0002-7166-0183
-    email: xenia.perez-sitja@earlham.ac.uk
-    role: Lead
-    affiliation: Earlham Institute / ELIXIR-UK
-
-Heleri Inno:
-    git: heleriinno
-    role: Contributor
-    affiliation: University of Tartu / ELIXIR-EE
-Eva Alloza:
+Aída Moure Fernández:
+    git: aidamouref
+    orcid: 0000-0001-8833-5750
     role: Contributor
     affiliation: Barcelona Supercomputing Center / ELIXIR-ES
+Ana Teresa Freitas:
+    email: ana.freitas@tecnico.ulisboa.pt
+    orcid: 0000-0002-2997-5990
+    role: Lead
+    affiliation: Instituto Superior Técnico / ELIXIR-PT
+Celia van Gelder:
+    email: celia.vangelder@health-ri.nl
+    orcid: 0000-0002-0223-2329
+    role: Lead
+    affiliation: Health-RI / ELIXIR-NL
+Danielle Welter:
+    git: daniwelter
+    orcid: 0000-0003-1058-2668
+    role: Contributor
+    affiliation: Luxembourg National Data Service / ELIXIR-LU
+Despoina Sousoni:
+    email: despoina.sousoni@elixir-europe.org
+    orcid: 0000-0002-5426-7881
+    role: Lead
+    affiliation: ELIXIR Hub
 Elaine Harrison:
     git: eharrie
-    role: Contributor
+    email: elaine.harrison@elixir-europe.org
+    orcid: 0000-0003-1149-2242
+    role: Lead
     affiliation: ELIXIR Hub
+Elin Kronander:
+    git: elinkronander
+    email: elin.kronander@nbis.se
+    orcid: 0000-0003-0280-6318
+    role: Contributor
+    affiliation: NBIS / ELIXIR-SE
+Eva Alloza:
+    email: eva.alloza@bsc.es
+    orcid: 0000-0001-8385-9336
+    role: Contributor
+    affiliation: Barcelona Supercomputing Center / ELIXIR-ES
+Federico Bianchini:
+    git: bianchini88
+    email: fredebi@uio.no
+    orcid: 0000-0002-9016-4820
+    role: Contributor
+    affiliation: University of Oslo / ELIXIR-NO
+Flavio Licciulli:
+    git: flaviolic
+    email: flavio.licciulli@ba.itb.cnr.it
+    orcid: 0000-0002-1861-8947
+    role: Contributor
+    affiliation: ITB-CNR / ELIXIR-IT
+Francesca de Leo:
+    email: francesca.deleo@cnr.it
+    orcid: 0000-0002-6027-1596
+    role: Lead
+    affiliation: IBIOM-CNR / ELIXIR-IT
+Hana Marčetić:
+    git: hanamarcetic
+    orcid: 0000-0002-3841-0377
+    role: Contributor
+    affiliation: Luxembourg Centre for Systems Biomedicine / ELIXIR-LU
+Helena Schnitzer:
+    git: HelenaSchnitzer
+    email: h.schnitzer@fz-juelich.de
+    orcid: 0000-0002-6382-9452
+    role: Contributor
+    affiliation: Forschungszentrum Jülich / ELIXIR-DE
+Heleri Inno:
+    git: heleriinno
+    orcid: 0000-0003-2043-0772
+    role: Contributor
+    affiliation: University of Tartu / ELIXIR-EE
 Ingeborg Winge:
+    email: ingeborg.winge@uib.no
+    orcid: 0000-0001-6139-5999
     role: Lead
     affiliation: University of Bergen / ELIXIR-NO
+Juan Arenas:
+    email: juan.arenas@elixir-europe.org
+    orcid: 0000-0001-5497-8045
+    role: Lead
+    affiliation: ELIXIR Hub
+Laura Portell Silva:
+    git: lauportell
+    orcid: 0000-0003-0390-3208
+    role: Contributor
+    affiliation: ELIXIR-ES
+Louiza Kalokairinou:
+    email: louiza.kalokairinou@elixir-europe.org
+    orcid: 0000-0002-5787-6535
+    role: Lead
+    affiliation: ELIXIR Hub
 Luciana Peixoto:
+    email: lucianapeixoto@biodata.pt
+    orcid: 0000-0002-3972-3447
     role: Lead
     affiliation: BioData.pt / ELIXIR-PT
+Mijke Jetten:
+    git: MijkeJetten
+    email: mijke.jetten@health-ri.nl
+    orcid: 0000-0001-9114-2896
+    role: Lead
+    affiliation: Health-RI / ELIXIR-NL
+Niclas Jareborg:
+    git: nicjar
+    email: niclas.jareborg@nbis.se
+    orcid: 0000-0002-4520-044X
+    role: Contributor
+    affiliation: NBIS / ELIXIR-SE
+Vera Herkommer:
+    email: vera.herkommer@elixir-europe.org
+    orcid: 0009-0009-8852-256X
+    role: Lead
+    affiliation: ELIXIR Hub
+Vilem Ded:
+    git: vildead
+    orcid: 0000-0001-9235-8496
+    role: Contributor
+    affiliation: ELIXIR-LU
+Xenia Perez Sitja:
+    git: sitjart
+    email: xenia.perez-sitja@earlham.ac.uk
+    orcid: 0000-0002-7166-0183
+    role: Lead
+    affiliation: Earlham Institute / ELIXIR-UK
