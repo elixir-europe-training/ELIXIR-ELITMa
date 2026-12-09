@@ -7,6 +7,15 @@
   location: Barcelona, Spain
   related_pages:
     - mod_dm
+- name: Node Data Management Strategy writing sessions
+  startDate: 2026-05-26
+  endDate: 2026-07-08
+  description: >
+    This online edition consisted of six sessions of 90 minutes. The result is 25 published Node examples from seven Nodes, spread over seven chapters.
+    [Find out more](https://elixir-europe-training.github.io/ELIXIR-ELITMa/dm-all-examples)
+  location: Online
+  related_pages:
+    - mod_dm
 - name: Node Data Management Strategy workshop
   startDate: 2025-05-19
   endDate: 2025-05-22
