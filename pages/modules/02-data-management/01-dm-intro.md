@@ -85,7 +85,7 @@ You do not need to solve these issues yet. The aim is to be clear about why you 
 
 </div>
 
-{% include example-card.html page_ids="dm-ex-luxembourg-node-member-onboarding" compact=true %}
+{% include example-card.html page_ids="dm-ex-luxembourg-node-member-onboarding, dm-ex-spain-scattered-rdm-initiatives" compact=true %}
 
 {% include callout.html type="tip" content="Common reasons to start are a funder requirement, a new role, a growing team or an evaluation. One clear reason is enough for now." %}
 
