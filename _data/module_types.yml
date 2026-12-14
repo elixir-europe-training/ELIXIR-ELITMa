@@ -2,11 +2,10 @@
 # status sets which group a module appears in: ready (Ready to use),
 # in development (In development) or planned (Planned).
 - title: ELIXIR introduction and governance
-  description: Introduces European and global research infrastructures, including regulatory bodies like ESFRI
+  description: The research infrastructure landscape, ELIXIR's role within it and its governance
   icon: /images/icons/icon-module-governance.svg
   type: Governance
   id: mod_gov
-  description:
   url: modules/governance
   status: planned
   order: 1
@@ -22,7 +21,7 @@
   order: 2
 
 - title: Strategic management
-  description: Lightweight tools and frameworks for monitoring and tracking strategic objectives using quantitative and qualitative indicators
+  description: Lightweight tools for setting, monitoring and reviewing strategic objectives
   icon: /images/icons/icon-module-strategic-management.svg
   id: mod_sm
   type: Strategic Management
@@ -32,7 +31,7 @@
   order: 3
 
 - title: Leading teams in ELIXIR
-  description: Aimed at ELIXIR Node staff and internal project leaders, this module develops leadership and team management skills.
+  description: Leadership and the practical skills needed to manage effective teams
   icon: /images/icons/icon-module-leading-teams.svg
   id: mod_teams
   type: Leading teams
@@ -42,7 +41,7 @@
   order: 4
 
 - title: Legal and ethical issues
-  description: Equipping participants with practical tools and strategies to navigate ethical, legal and social issues.
+  description: Practical tools and approaches for the ethical, legal and social issues Nodes face
   icon: /images/icons/icon-module-elsi.svg
   id: mod_elsi
   leads:
@@ -62,7 +61,7 @@
   order: 6
 
 - title: Financial management
-  description: Theoretical and practical financial management techniques for ELIXIR Nodes
+  description: Theoretical and practical financial management approaches for ELIXIR Nodes
   icon: /images/icons/icon-module-finance.svg
   id: mod_fm
   type: Finance
@@ -72,7 +71,7 @@
   order: 7
 
 - title: Project management
-  description: Promotes project management best practices and provides a flexible, open-access tool adaptable for each Node's requirements
+  description: Project management good practice with flexible, open tools for each Node
   icon: /images/icons/icon-module-pm.svg
   id: mod_pm
   leads:
@@ -82,17 +81,17 @@
   order: 8
 
 - title: Impact
-  description: Impact First delivered as part of the SPARKLE staff exchange in 2024, further development will occur as part of the PeoplePulse project.
+  description: Approaches for understanding, measuring and demonstrating the impact of Node activities
   icon: /images/icons/icon-module-impact.svg
   id: mod_impact
-  type: Project management
+  type: Impact
   leads: [Ingeborg Winge]
   url: modules/impact
   status: in development
   order: 9
 
 - title: Carbon footprint
-  description: The first course is under development in collaboration with ELIXIR-STEERS and SPARKLE staff exchange projects.
+  description: Practical approaches to measuring and reducing the environmental impact of ELIXIR activities
   icon: /images/icons/icon-module-cf.svg
   id: mod_cf
   leads: [Luciana Peixoto]

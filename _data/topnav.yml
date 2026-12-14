@@ -6,19 +6,19 @@ subitems:
   - title: Modules
     url: /modules
     subitems:
-      - title: Intro to ELIXIR & Governance
+      - title: ELIXIR introduction and governance
         url: modules/governance/
       - title: Node data management strategy
         url: modules/data-management/
       - title: Strategic management
         url: modules/strategic-management/
-      - title: Leading teams
+      - title: Leading teams in ELIXIR
         url: modules/leading-teams/
-      - title: Legal & ethical
+      - title: Legal and ethical issues
         url: modules/elsi/
       - title: Communication
         url: modules/communication/
-      - title: Finance
+      - title: Financial management
         url: modules/finance/
       - title: Project management
         url: modules/project-management/
