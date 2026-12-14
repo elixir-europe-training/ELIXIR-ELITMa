@@ -6,7 +6,8 @@ permalink: /modules/carbon-footprint/
 page_img: /icons/icon-module-cf.svg
 ---
 
-The first course is under development in collaboration with ELIXIR-STEERS and SPARKLE staff exchange projects, involving Nodes from Portugal, Italy, Norway and the Hub.
+This module explores practical approaches to measuring and reducing the environmental impact of ELIXIR activities.
+
 ## Module Chapters
 {% include section-navigation-tiles.html type="Carbon footprint" %}
 

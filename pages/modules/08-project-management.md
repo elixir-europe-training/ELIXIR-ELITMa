@@ -6,7 +6,7 @@ permalink: /modules/project-management/
 # page_img: /icons/icon-module-pm.svg
 ---
 
-This module promotes project management best practices and provides a flexible, open-access tool adaptable for each Node’s requirements.
+This module introduces project management good practice and provides flexible, open tools that can be adapted to the requirements of individual Nodes. You learn to apply these tools and adapt them to your Node's needs.
 
 
 ## Module Chapters

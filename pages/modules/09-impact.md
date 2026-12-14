@@ -6,7 +6,8 @@ permalink: /modules/impact/
 page_img: /icons/icon-module-impact.svg
 ---
 
-Impact First delivered as part of the SPARKLE staff exchange in 2024, further development will occur as part of the PeoplePulse project.
+This module introduces approaches for understanding, measuring and demonstrating the impact of ELIXIR Node activities.
+
 ## Module Chapters
 {% include section-navigation-tiles.html type="Impact" %}
 
