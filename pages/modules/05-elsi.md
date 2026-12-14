@@ -5,7 +5,7 @@ page_id: mod_elsi
 permalink: /modules/elsi/
 ---
 
-This workshop addresses ethical, legal and social issues (ELSI) faced by ELIXIR Nodes, equipping participants with practical tools and strategies to navigate these challenges.
+This module addresses the ethical, legal and social issues (ELSI) faced by ELIXIR Nodes and provides practical tools and approaches for dealing with these challenges. You learn why these issues matter for ELIXIR services, and which good practice and tools can help you address them.
 
 
 ## Module Chapters

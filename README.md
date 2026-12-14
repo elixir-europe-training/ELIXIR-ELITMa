@@ -4,9 +4,9 @@
 
 **Website: <https://elixir-europe-training.github.io/ELIXIR-ELITMa/>**
 
-ELITMa gives ELIXIR Node staff the skills, practical guidance and onboarding they need to plan and deliver Node activities – coordination, training, service provision, infrastructure management, events and communication. It was established in 2019 and is developed *by the Nodes, for the Nodes*, with support from the EU-funded [ELIXIR-STEERS](https://elixir-europe.org/about-us/how-funded/eu-projects/steers) project and the internal ELIXIR project [PeoplePulse](https://elixir-europe.org/internal-projects/commissioned-services/people).
+ELITMa gives ELIXIR Node staff the skills, practical guidance and onboarding they need to plan and deliver Node activities – coordination, training, service provision, infrastructure management, events and communication. It was established in 2019 and is developed *by the Nodes, for the Nodes*. Read more about the programme and how it is supported on the [About](https://elixir-europe-training.github.io/ELIXIR-ELITMa/about) page.
 
-The programme has ten modules at different stages of development. This repository holds the online course materials; modules with content so far include **Node data management strategy** and **Communication**. For the full programme, see [ELITMa on the ELIXIR website](https://elixir-europe.org/platforms/training/elitma).
+This repository holds the online course materials. The [Modules](https://elixir-europe-training.github.io/ELIXIR-ELITMa/modules) page shows the status of each module. For the full programme, see [ELITMa on the ELIXIR website](https://elixir-europe.org/platforms/training/elitma).
 
 ## Contributing
 
@@ -16,7 +16,7 @@ Contributions from across the Nodes are welcome.
 * **Changing how the site works:** read [Site components](https://elixir-europe-training.github.io/ELIXIR-ELITMa/site-components) first – it documents the custom includes, the theme overrides and the data files.
 * **Getting credited:** add yourself to `_data/CONTRIBUTORS.yml` (see [Crediting contributions](https://elixir-europe-training.github.io/ELIXIR-ELITMa/how-to-contribute#crediting-contributions)).
 
-To help develop a new module, contact Celia van Gelder (celia.vangelder@health-ri.nl).
+To help develop a module or ask a question about one, see [Who to contact](https://elixir-europe-training.github.io/ELIXIR-ELITMa/contributors#who-to-contact).
 
 ## Running the site locally
 

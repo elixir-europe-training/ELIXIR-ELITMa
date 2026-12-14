@@ -6,7 +6,7 @@ permalink: /modules/strategic-management/
 page_img: /icons/icon-module-strategic-management.svg
 ---
 
-This module introduces lightweight tools and frameworks for monitoring and tracking strategic objectives using quantitative and qualitative indicators.
+This module introduces lightweight tools and frameworks for setting, monitoring and reviewing strategic objectives using quantitative and qualitative indicators. You learn to apply these tools to make effective use of resources and support the implementation of organisational goals.
 
 ## Module chapters
 {% include section-navigation-tiles.html type="Strategic management" %}
