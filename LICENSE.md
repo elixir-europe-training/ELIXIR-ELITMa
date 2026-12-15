@@ -20,6 +20,12 @@ The ELIXIR logo, ELIXIR Node logos and other logos are not covered by this licen
 
 Except where otherwise noted, the software and infrastructure provided are made available under the [OSI][osi]-approved [MIT license][mit-license].
 
+This site is built on the [ELIXIR Toolkit Theme][ett] (ETT), which is also available under the MIT license. Some files in `_includes/` are modified copies of ETT files. The first copyright line below covers the ETT code and the second covers the code added for ELITMa.
+
+> Copyright (c) 2021 ELIXIR Belgium (ELIXIR Toolkit Theme)
+>
+> Copyright (c) 2022-2026 ELITMa contributors
+>
 > Permission is hereby granted, free of charge, to any person obtaining
 > a copy of this software and associated documentation files (the
 > "Software"), to deal in the Software without restriction, including
@@ -39,6 +45,7 @@ Except where otherwise noted, the software and infrastructure provided are made 
 > OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 > WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
+[ett]: https://github.com/ELIXIR-Belgium/elixir-toolkit-theme
 [cc-by-human]: https://creativecommons.org/licenses/by/4.0/
 [mit-license]: https://opensource.org/licenses/mit-license.html
 [osi]: https://opensource.org
